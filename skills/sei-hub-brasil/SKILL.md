@@ -45,8 +45,13 @@ unidade**. Acesso: `#lnkInfraUnidade` → "Unidades com Permissão".
 | id em `chkInfraItem` | `<ID>` (leia na tela de troca; **não** deduza pelo nome) |
 
 ```bash
-python ../sei-brasil/scripts/sei_atribuidos.py          # todas as unidades de uma vez
+python scripts/sei_atribuidos.py          # todas as unidades de uma vez
+python scripts/sei_login.py caixa         # caixa da unidade atual
+python scripts/sei_login.py tela          # diagnostica a tela de login (nao autentica)
 ```
+
+Os dois scripts vêm dentro desta skill (veja `scripts/ORIGEM.md`) e são os mesmos do
+catálogo genérico `sei-brasil`; a mecânica é documentada lá.
 
 ## Particularidades medidas no SEI 4.0.12
 
