@@ -27,6 +27,10 @@ export SEI_ITEM_HINT="<termo-do-item-no-cofre>"
 
 - Produto: SEI 4.0.12, sistema "HU BRASIL" (nome e versão aparecem no rodapé de qualquer
   instalação — confira ali antes de assumir comportamento de outra versão).
+- **Acesso: pela internet, sem VPN.** O DNS público (`8.8.8.8`, `1.1.1.1`) resolve para
+  IP público; dentro da rede o DNS interno resolve o mesmo nome para IP privado
+  (split-DNS) — os dois caminhos funcionam. Se não abrir, o problema é proxy/DNS do
+  local, não exigência de VPN.
 - Login: formulário SIP padrão (`#frmLogin`), botão de acesso `#sbmAcessar`, **sem SSO**.
   Captcha não aparece no primeiro acesso; se aparecer, resolva no navegador e siga por CDP.
 - `#selOrgao` **traz lista** (a Rede tem vários hospitais): sem `SEI_ORGAO` o login é
