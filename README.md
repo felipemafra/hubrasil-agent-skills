@@ -14,6 +14,17 @@ variável de ambiente ou no seu fork — nunca neste repositório público.
 |---|---|---|
 | `sei-hub-brasil` | Perfil de instalação do SEI 4.x (HU BRASIL): órgão, unidades, leitura de atribuídos e regras locais — como modelo para preencher com os dados da sua unidade. | [`skills/sei-hub-brasil`](skills/sei-hub-brasil) |
 
+## O que vem em cada skill
+
+Cada skill é autossuficiente: `SKILL.md` + `scripts/` + `requirements.txt`. Nada de
+depender de outra pasta ao lado.
+
+| Dependência | Necessária para | Como obter |
+|---|---|---|
+| Playwright + chromium | todos os scripts de navegador | `pip install -r skills/sei-hub-brasil/requirements.txt && python -m playwright install chromium` |
+| Bitwarden (`bw serve`) | credencial sem digitar senha | skill `bitwarden-vault` no catálogo `agent-skills`; alternativa: `SEI_USUARIO`/`SEI_SENHA` |
+| `anonimizacao-lgpd` | ler processo com dado pessoal | skill `anonimizacao-lgpd` no catálogo `agent-skills` (**não** incluída aqui) |
+
 ## Instruções para agentes
 
 1. Importe primeiro `sei-brasil` (do catálogo genérico): é ele que tem login, `infra_hash`,

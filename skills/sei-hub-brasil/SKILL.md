@@ -45,17 +45,27 @@ unidade**. Acesso: `#lnkInfraUnidade` → "Unidades com Permissão".
 | id em `chkInfraItem` | `<ID>` (leia na tela de troca; **não** deduza pelo nome) |
 
 ```bash
-python scripts/sei_atribuidos.py          # todas as unidades de uma vez
-python scripts/sei_login.py caixa         # caixa da unidade atual
-python scripts/sei_login.py tela          # diagnostica a tela de login (nao autentica)
+pip install -r requirements.txt && python -m playwright install chromium   # uma vez
+
+python scripts/sei_atribuidos.py                    # tudo atribuído ao usuário, todas as unidades
+python scripts/sei_caixa.py --unidade <SUBSTR>       # caixa de uma unidade (paginada)
+python scripts/sei_caixa.py --usuario <login> --jsonl paginas.jsonl
+python scripts/sei_login.py tela                     # diagnostica a tela de login (nao autentica)
 ```
+
+Dependências: **Playwright** (obrigatória, já no `requirements.txt`) e o navegador
+`chromium` do próprio Playwright. Opcionais: `bw serve` para a credencial (senão
+`SEI_USUARIO`/`SEI_SENHA`) e a skill `anonimizacao-lgpd` — **não incluída aqui**, vive no
+catálogo genérico (`agent-skills/skills/anonimizacao-lgpd`) e é obrigatória antes de ler
+processo com dado pessoal.
 
 Os dois scripts vêm dentro desta skill (veja `scripts/ORIGEM.md`) e são os mesmos do
 catálogo genérico `sei-brasil`; a mecânica é documentada lá.
 
 ## Particularidades medidas no SEI 4.0.12
 
-- Visão detalhada (`#tblProcessosDetalhado`): **11 colunas** — em outras instalações há 14.
+- Visão detalhada (`#tblProcessosDetalhado`): a contagem de colunas muda conforme a tela —
+  medido nesta instalação: **14** na caixa da unidade e **11** na lista de atribuídos a mim.
   Sempre mapeie pelo texto do cabeçalho.
 - `#lnkInfraUnidade` aparece **duplicado** no DOM (barra fixa + responsiva); o primeiro é
   invisível e trava `page.click`. Use o `onclick` do visível.
