@@ -46,6 +46,7 @@ unidade**. Acesso: `#lnkInfraUnidade` → "Unidades com Permissão".
 
 ```bash
 pip install -r requirements.txt && python -m playwright install chromium   # uma vez
+python scripts/verificar.py                          # diz o que falta no ambiente
 
 python scripts/sei_atribuidos.py                    # tudo atribuído ao usuário, todas as unidades
 python scripts/sei_caixa.py --unidade <SUBSTR>       # caixa de uma unidade (paginada)

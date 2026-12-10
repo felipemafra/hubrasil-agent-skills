@@ -15,6 +15,19 @@ variável de ambiente ou no seu fork — nunca neste repositório público.
 | `sei-hub-brasil` | Perfil de instalação do SEI 4.x (HU BRASIL): órgão, unidades, leitura de atribuídos e regras locais — como modelo para preencher com os dados da sua unidade. | [`skills/sei-hub-brasil`](skills/sei-hub-brasil) |
 | `anonimizacao-lgpd` | Anonimização determinística de dados pessoais (PDF, DOCX, HTML, TXT) antes de mandar documento a LLM — **incluída** porque o SEI lida com processo de pessoa física. | [`skills/anonimizacao-lgpd`](skills/anonimizacao-lgpd) |
 
+## Começar em 4 comandos
+
+```bash
+git clone https://github.com/felipemafra/hubbrasil-agent-skills
+cd hubbrasil-agent-skills/skills/sei-hub-brasil
+pip install -r requirements.txt && python -m playwright install chromium
+python scripts/verificar.py            # lista o que falta (variáveis, cofre, rede)
+```
+
+Depois de `verificar.py` sair `0`: defina `SEI_URL` e `SEI_ORGAO` e rode
+`python scripts/sei_caixa.py`. A ordem completa, escritas para outro agente seguir, está em
+[`AGENTS.md`](AGENTS.md).
+
 ## O que vem em cada skill
 
 Cada skill é autossuficiente: `SKILL.md` + `scripts/` + `requirements.txt`. Nada de
