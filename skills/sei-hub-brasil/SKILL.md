@@ -55,9 +55,13 @@ python scripts/sei_login.py tela                     # diagnostica a tela de log
 
 Dependências: **Playwright** (obrigatória, já no `requirements.txt`) e o navegador
 `chromium` do próprio Playwright. Opcionais: `bw serve` para a credencial (senão
-`SEI_USUARIO`/`SEI_SENHA`) e a skill `anonimizacao-lgpd` — **não incluída aqui**, vive no
-catálogo genérico (`agent-skills/skills/anonimizacao-lgpd`) e é obrigatória antes de ler
-processo com dado pessoal.
+`SEI_USUARIO`/`SEI_SENHA`) e a skill `anonimizacao-lgpd`, **incluída neste repositório** — obrigatória antes de ler
+processo com dado pessoal:
+
+```bash
+python ../anonimizacao-lgpd/scripts/anonimizar.py documento.pdf --check   # exit 3 = tem PII
+python ../anonimizacao-lgpd/scripts/anonimizar.py documento.pdf -o doc.anon.txt
+```
 
 Os dois scripts vêm dentro desta skill (veja `scripts/ORIGEM.md`) e são os mesmos do
 catálogo genérico `sei-brasil`; a mecânica é documentada lá.

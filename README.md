@@ -13,6 +13,7 @@ variável de ambiente ou no seu fork — nunca neste repositório público.
 | Skill | Descrição | Caminho |
 |---|---|---|
 | `sei-hub-brasil` | Perfil de instalação do SEI 4.x (HU BRASIL): órgão, unidades, leitura de atribuídos e regras locais — como modelo para preencher com os dados da sua unidade. | [`skills/sei-hub-brasil`](skills/sei-hub-brasil) |
+| `anonimizacao-lgpd` | Anonimização determinística de dados pessoais (PDF, DOCX, HTML, TXT) antes de mandar documento a LLM — **incluída** porque o SEI lida com processo de pessoa física. | [`skills/anonimizacao-lgpd`](skills/anonimizacao-lgpd) |
 
 ## O que vem em cada skill
 
@@ -23,7 +24,13 @@ depender de outra pasta ao lado.
 |---|---|---|
 | Playwright + chromium | todos os scripts de navegador | `pip install -r skills/sei-hub-brasil/requirements.txt && python -m playwright install chromium` |
 | Bitwarden (`bw serve`) | credencial sem digitar senha | skill `bitwarden-vault` no catálogo `agent-skills`; alternativa: `SEI_USUARIO`/`SEI_SENHA` |
-| `anonimizacao-lgpd` | ler processo com dado pessoal | skill `anonimizacao-lgpd` no catálogo `agent-skills` (**não** incluída aqui) |
+| `pdftotext` (poppler) | anonimizar **PDF** | opcional; DOCX/XLSX/PPTX/HTML/TXT usam só a stdlib |
+
+## Skills copiadas de outro repositório
+
+`sei-hub-brasil` e `anonimizacao-lgpd` trazem cópia dos scripts do catálogo
+`agent-skills` (fonte canônica). Cada cópia tem um `ORIGEM.md`/`scripts/ORIGEM.md` dizendo
+de onde veio e como ressincronizar: corrija lá, recopie para cá.
 
 ## Instruções para agentes
 
