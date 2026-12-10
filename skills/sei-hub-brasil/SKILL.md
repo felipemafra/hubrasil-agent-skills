@@ -86,9 +86,15 @@ catálogo genérico `sei-brasil`; a mecânica é documentada lá.
 
 ## Regras locais
 
-1. **Nunca assinar documento no SEI em nome do titular da conta** — nem "para adiantar".
+1. **Nunca assinar documento no SEI em nome do titular da conta** — nem "para adiantar". Corpo de ofício/e-mail termina em `"Atenciosamente,"`; despacho interno termina em `"À consideração superior."` (sem `"Local e data"`, sem cargo/SIAPE no texto).
 2. Processo com dado pessoal (pessoa física, sindicato, ouvidoria, saúde): rodar
    `anonimizacao-lgpd` antes de qualquer leitura pelo LLM.
 3. Número de processo **não** indica unidade de origem: leia no processo.
 4. Falha de login com os campos conferidos pede regravação da credencial no cofre — não
    variação de preenchimento. Três tentativas é o limite prático.
+5. **Nunca montar URL de ação à mão:** sem `infra_hash` válido a sessão cai ("Link sem assinatura"). Parta sempre dos links/funções da página atual.
+6. **Nada sai sem ordem explícita:** envio de e-mail ou ação irreversível só após confirmação explícita do usuário. E-mails devem ser juntados impressos em PDF, nunca transcritos.
+7. **Formato padrão ao listar processos atribuídos:**
+   - Resumo em 1 linha: `Seus processos atribuídos no SEI (<Órgão>): X designações, Y processos distintos — <Unidade1> N, <Unidade2> M.`
+   - Tabela Markdown: `| Processo | Unidade | Tipo / objeto | Marcador |`
+   - Nota final: `A lista de atribuídos não traz dias parados — prazo só abrindo cada processo e lendo o histórico. Nada foi tramitado, é leitura.`
