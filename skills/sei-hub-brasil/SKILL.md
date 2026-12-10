@@ -53,6 +53,8 @@ pip install -r requirements.txt && python -m playwright install chromium   # uma
 python scripts/verificar.py                          # diz o que falta no ambiente
 
 python scripts/sei_atribuidos.py                    # tudo atribuído ao usuário, todas as unidades
+python scripts/sei_atribuidos.py --com-data         # opcional: inclui data da última modificação (mais lento)
+python scripts/sei_unidades.py                      # lista as unidades (caixas) com permissão
 python scripts/sei_caixa.py --unidade <SUBSTR>       # caixa de uma unidade (paginada)
 python scripts/sei_caixa.py --usuario <login> --jsonl paginas.jsonl
 python scripts/sei_login.py tela                     # diagnostica a tela de login (nao autentica)
