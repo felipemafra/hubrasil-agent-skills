@@ -28,6 +28,32 @@ Depois de `verificar.py` sair `0`: defina `SEI_URL` e `SEI_ORGAO` e rode
 `python scripts/sei_caixa.py`. A ordem completa, escritas para outro agente seguir, está em
 [`AGENTS.md`](AGENTS.md).
 
+## Copia e cola para colegas da HU Brasil
+
+Se você usa **Antigravity** (ou outro agente compatível com `SKILL.md`), copie e cole o bloco abaixo no terminal para instalar as skills localmente:
+
+**Windows (PowerShell):**
+```powershell
+git clone https://github.com/felipemafra/hubbrasil-agent-skills $env:TEMP\hubbrasil-agent-skills
+Copy-Item -Recurse -Force $env:TEMP\hubbrasil-agent-skills\skills\* "$env:USERPROFILE\.gemini\config\skills\"
+```
+
+**Linux / macOS:**
+```bash
+git clone https://github.com/felipemafra/hubbrasil-agent-skills /tmp/hubbrasil-agent-skills
+mkdir -p ~/.gemini/config/skills && cp -r /tmp/hubbrasil-agent-skills/skills/* ~/.gemini/config/skills/
+```
+
+### Perguntas que você precisa responder (variáveis de ambiente)
+
+Antes de rodar pela primeira vez, defina estas variáveis no seu ambiente (ou peça para o agente configurar para você):
+
+1. **Qual é a URL do seu SEI?** (`SEI_URL`) — Ex.: `https://sei.<dominio>.gov.br`
+2. **Qual é o seu órgão no seletor de login?** (`SEI_ORGAO`) — Substring exata que aparece em `#selOrgao` (se não souber, rode `python scripts/sei_login.py tela` para listar).
+3. **Como você vai autenticar?**
+   - **Com Bitwarden (`bw serve`):** informe `SEI_ITEM_HINT` (termo para localizar o item no cofre).
+   - **Sem Bitwarden:** informe `SEI_USUARIO` e `SEI_SENHA` nas variáveis de ambiente da sessão.
+
 ## O que vem em cada skill
 
 Cada skill é autossuficiente: `SKILL.md` + `scripts/` + `requirements.txt`. Nada de
