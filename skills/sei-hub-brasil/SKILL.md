@@ -100,3 +100,9 @@ catálogo genérico `sei-brasil`; a mecânica é documentada lá.
    - Resumo em 1 linha: `Seus processos atribuídos no SEI (<Órgão>): X designações, Y processos distintos — <Unidade1> N, <Unidade2> M.`
    - Tabela Markdown: `| Processo | Unidade | Tipo / objeto | Marcador |`
    - Nota final: `A lista de atribuídos não traz dias parados — prazo só abrindo cada processo e lendo o histórico. Nada foi tramitado, é leitura.`
+
+## Desempenho
+
+`scripts/sei_atribuidos.py` leva ~31 s (3 unidades) com o padrão `SEI_ESPERA_FACTOR=0.3`;
+`SEI_ESPERA_FACTOR=1.0` reproduz as pausas conservadoras originais (~84 s). Tabela de
+medições, o que não funcionou e como remedir: `references/desempenho.md`.

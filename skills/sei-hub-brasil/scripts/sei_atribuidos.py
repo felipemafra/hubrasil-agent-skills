@@ -22,6 +22,14 @@ import os
 import re
 import sys
 import time
+def dorme(segundos):
+    """Espera fixa calibrável: SEI_ESPERA_FACTOR escala as pausas (padrão 0.3, medido).
+
+    As pausas existem porque o SEI renderiza por ajax; o fator permite medir o mínimo
+    seguro por unidade em vez de chutar. Ver references/desempenho.md.
+    """
+    f = float(os.environ.get("SEI_ESPERA_FACTOR", "0.3") or 0.3)
+    time.sleep(segundos * f)
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sei_login as sl  # noqa: E402
@@ -39,7 +47,7 @@ def clique_texto(page, texto, exato=True, timeout=15):
       a.click(); return true;
     }""", {"t": texto, "exato": exato})
     if ok:
-        time.sleep(2)
+        dorme(2)
         try:
             page.wait_for_load_state("networkidle", timeout=timeout * 1000)
         except Exception:
@@ -68,7 +76,7 @@ def abrir_troca(page):
         page.wait_for_load_state("networkidle", timeout=30000)
     except Exception:
         pass
-    time.sleep(2)
+    dorme(2)
     return bool(page.query_selector("input[name=chkInfraItem]"))
 
 
@@ -119,7 +127,7 @@ def ultima_modificacao(page, href):
             page.wait_for_load_state("networkidle", timeout=15000)
         except Exception:
             pass
-        time.sleep(1.5)
+        dorme(1.5)
         clicou = False
         for fr in [page.main_frame] + list(page.frames):
             try:
@@ -137,7 +145,7 @@ def ultima_modificacao(page, href):
                 continue
         if not clicou:
             return ""
-        time.sleep(2)
+        dorme(2)
         try:
             page.wait_for_load_state("networkidle", timeout=15000)
         except Exception:
@@ -191,7 +199,7 @@ def coletar(page, com_data=False):
         if not atual:
             continue
         page.evaluate("document.getElementById('%s').click()" % atual)
-        time.sleep(6)
+        dorme(6)
         try:
             page.wait_for_load_state("networkidle", timeout=20000)
         except Exception:
@@ -200,14 +208,14 @@ def coletar(page, com_data=False):
 
         clique_texto(page, "Controle de Processos")
         teve_link = clique_texto(page, "Ver processos atribuídos a mim", exato=False)
-        time.sleep(4)
+        dorme(4)
         # visão detalhada é função da página (mundo principal do frame)
         page.evaluate("() => { try { trocarVisualizacao('D'); } catch (e) {} }")
-        time.sleep(5)
+        dorme(5)
         cab, linhas, hrefs = ler_detalhada(page)
         if cab is None:
             page.wait_for_load_state("networkidle", timeout=20000)
-            time.sleep(6)
+            dorme(6)
             cab, linhas, hrefs = ler_detalhada(page)
         if cab is None:
             registro.append({"unidade": unidade, "vazio": True, "link_filtro": teve_link,

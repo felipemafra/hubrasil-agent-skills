@@ -1,4 +1,4 @@
-# hubbrasil-agent-skills
+# hubrasil-agent-skills
 
 Skills de agente com o **perfil de instalação** das unidades da Rede Ebserh / HU Brasil,
 complementares ao catálogo genérico [agent-skills](https://github.com/felipemafra/agent-skills).
@@ -18,8 +18,8 @@ variável de ambiente ou no seu fork — nunca neste repositório público.
 ## Começar em 4 comandos
 
 ```bash
-git clone https://github.com/felipemafra/hubbrasil-agent-skills
-cd hubbrasil-agent-skills/skills/sei-hub-brasil
+git clone https://github.com/felipemafra/hubrasil-agent-skills
+cd hubrasil-agent-skills/skills/sei-hub-brasil
 pip install -r requirements.txt && python -m playwright install chromium
 python scripts/verificar.py            # lista o que falta (variáveis, cofre, rede)
 ```
@@ -34,14 +34,14 @@ Se você usa **Antigravity** (ou outro agente compatível com `SKILL.md`), copie
 
 **Windows (PowerShell):**
 ```powershell
-git clone https://github.com/felipemafra/hubbrasil-agent-skills $env:TEMP\hubbrasil-agent-skills
-Copy-Item -Recurse -Force $env:TEMP\hubbrasil-agent-skills\skills\* "$env:USERPROFILE\.gemini\config\skills\"
+git clone https://github.com/felipemafra/hubrasil-agent-skills $env:TEMP\hubrasil-agent-skills
+Copy-Item -Recurse -Force $env:TEMP\hubrasil-agent-skills\skills\* "$env:USERPROFILE\.gemini\config\skills\"
 ```
 
 **Linux / macOS:**
 ```bash
-git clone https://github.com/felipemafra/hubbrasil-agent-skills /tmp/hubbrasil-agent-skills
-mkdir -p ~/.gemini/config/skills && cp -r /tmp/hubbrasil-agent-skills/skills/* ~/.gemini/config/skills/
+git clone https://github.com/felipemafra/hubrasil-agent-skills /tmp/hubrasil-agent-skills
+mkdir -p ~/.gemini/config/skills && cp -r /tmp/hubrasil-agent-skills/skills/* ~/.gemini/config/skills/
 ```
 
 ### Perguntas que você precisa responder (variáveis de ambiente)
