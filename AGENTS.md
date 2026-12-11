@@ -70,3 +70,8 @@ específica (Hermes, Claude Code, Codex, Antigravity, Cursor). O que muda entre 
 como as skills são registradas: copie `skills/` para o diretório de skills do seu agente
 (`~/.claude/skills`, `~/.codex/skills`, `~/.gemini/skills`, ou equivalente) ou aponte o
 agente para este repositório e peça para ler este `AGENTS.md`.
+
+**Máquina sem Playwright:** não instale nada nem copie script para cá. Use `sei_cdp.py` do
+catálogo `agent-skills` (`skills/sei-brasil/scripts/`): fala CDP direto com um navegador já
+aberto em `--remote-debugging-port`, em stdlib pura. Mesmas tarefas de leitura
+(`estado`, `login`, `caixa`, `abrir`, `doc`, `js`), sem `playwright` e sem `websockets`.

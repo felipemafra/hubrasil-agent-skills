@@ -60,10 +60,19 @@ python scripts/sei_caixa.py --usuario <login> --jsonl paginas.jsonl
 python scripts/sei_login.py tela                     # diagnostica a tela de login (nao autentica)
 ```
 
-Dependências: **Playwright** (obrigatória, já no `requirements.txt`) e o navegador
-`chromium` do próprio Playwright. Opcionais: `bw serve` para a credencial (senão
+Dependências: **Playwright** (obrigatória dos scripts desta skill, já no `requirements.txt`) e o
+navegador `chromium` do próprio Playwright. Opcionais: `bw serve` para a credencial (senão
 `SEI_USUARIO`/`SEI_SENHA`) e a skill `anonimizacao-lgpd`, **incluída neste repositório** — obrigatória antes de ler
 processo com dado pessoal:
+
+> **Sem Playwright instalado?** Não copie um transporte para cá: o catálogo genérico `sei-brasil`
+> tem `sei_cdp.py`, que fala Chrome DevTools Protocol direto, em stdlib pura (não precisa de
+> `playwright` nem de `websockets`) e reaproveita o navegador já aberto em
+> `--remote-debugging-port`. Vale também quando a sessão é longa com muitas leituras pequenas —
+> para uma varredura completa de unidades, o caminho Playwright mede menos tempo.
+> Primeiro uso: `python sei_cdp.py orgaos` (lista `#selOrgao` por HTTP, sem navegador) e
+> `python sei_cdp.py configurar` (pergunta URL e órgão uma vez e grava config local).
+> Deixar uma cópia aqui criaria a terceira cópia da mesma mecânica — a canônica é a do catálogo.
 
 ```bash
 python ../anonimizacao-lgpd/scripts/anonimizar.py documento.pdf --check   # exit 3 = tem PII

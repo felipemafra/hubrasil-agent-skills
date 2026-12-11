@@ -62,6 +62,7 @@ depender de outra pasta ao lado.
 | Dependência | Necessária para | Como obter |
 |---|---|---|
 | Playwright + chromium | todos os scripts de navegador | `pip install -r skills/sei-hub-brasil/requirements.txt && python -m playwright install chromium` |
+| *(nenhuma)* — transporte CDP | alternativa aos scripts de navegador, quando não há Playwright ou a sessão é longa | `sei_cdp.py` do catálogo `agent-skills` → `skills/sei-brasil/scripts/`; roda em stdlib pura sobre um navegador já aberto em `--remote-debugging-port` |
 | Bitwarden (`bw serve`) | credencial sem digitar senha | skill `bitwarden-vault` no catálogo `agent-skills`; alternativa: `SEI_USUARIO`/`SEI_SENHA` |
 | `pdftotext` (poppler) | anonimizar **PDF** | opcional; DOCX/XLSX/PPTX/HTML/TXT usam só a stdlib |
 
