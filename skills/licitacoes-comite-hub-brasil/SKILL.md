@@ -155,6 +155,13 @@ Sem elogio, sem paráfrase do documento.
 | Nenhum documento classificado anexado ao processo eletrônico | PCIST art. 29, § único |
 | Varredura de PII/sigilo feita no artefato antes de sair da unidade | LAI art. 31; LGPD |
 
+## 8. Uso fora do agente
+
+Quem analisa em chat web ou em outra ferramenta usa
+[`references/prompt-de-bolso.md`](references/prompt-de-bolso.md): a mesma dinâmica em um bloco
+copiável — rito E0→E7, seis superfícies, E2.5, gate duplo e relatório de inconformidade. É derivado
+desta skill e muda no mesmo commit quando o rito mudar.
+
 ## Dependências
 
-Nenhuma. Skill documental: `SKILL.md` + `references/sigilo-e-processo-apartado.md`.
+Nenhuma. Skill documental: `SKILL.md` + `references/`.
