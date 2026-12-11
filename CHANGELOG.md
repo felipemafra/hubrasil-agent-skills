@@ -5,6 +5,9 @@ Todas as alterações notáveis deste repositório serão documentadas neste arq
 ## [2026-12-11]
 
 ### Adicionado
+- `skills/licitacoes-comite-hub-brasil/references/prompt-de-bolso.md`: a dinâmica em um bloco
+  copiável, para análise em chat web ou por colega sem o agente — substitui o uso de documento
+  avulso como prompt.
 - `skills/licitacoes-comite-hub-brasil/`: nova skill com o **rito do comitê de licitações** da Rede
   Ebserh ancorado em Lei 13.303 + RCC 3.0 — âmbito normativo, papéis, estações E0→E7 com gate E6,
   as cinco superfícies de impugnação, checklist do art. 20 ao art. 277 e as proibições de atuação
