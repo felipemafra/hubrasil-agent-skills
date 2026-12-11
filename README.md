@@ -13,6 +13,7 @@ variável de ambiente ou no seu fork — nunca neste repositório público.
 | Skill | Descrição | Caminho |
 |---|---|---|
 | `sei-hub-brasil` | Perfil de instalação do SEI 4.x (HU BRASIL): órgão, unidades, leitura de atribuídos e regras locais — como modelo para preencher com os dados da sua unidade. | [`skills/sei-hub-brasil`](skills/sei-hub-brasil) |
+| `licitacoes-comite-hub-brasil` | Comitê de licitações sob **Lei 13.303 + RCC 3.0**: rito E0→E7, papéis, as cinco superfícies de impugnação e o regime de sigilo (valor estimado, grau de sigilo, processo apartado, credencial no SEI). | [`skills/licitacoes-comite-hub-brasil`](skills/licitacoes-comite-hub-brasil) |
 | `anonimizacao-lgpd` | Anonimização determinística de dados pessoais (PDF, DOCX, HTML, TXT) antes de mandar documento a LLM — **incluída** porque o SEI lida com processo de pessoa física. | [`skills/anonimizacao-lgpd`](skills/anonimizacao-lgpd) |
 
 ## Começar em 4 comandos

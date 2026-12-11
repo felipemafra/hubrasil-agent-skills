@@ -2,6 +2,18 @@
 
 Todas as alterações notáveis deste repositório serão documentadas neste arquivo.
 
+## [2026-12-11]
+
+### Adicionado
+- `skills/licitacoes-comite-hub-brasil/`: nova skill com o **rito do comitê de licitações** da Rede
+  Ebserh ancorado em Lei 13.303 + RCC 3.0 — âmbito normativo, papéis, estações E0→E7 com gate E6,
+  as cinco superfícies de impugnação, checklist do art. 20 ao art. 277 e as proibições de atuação
+  (não decide por alçada, não assina, não grava em processo sem ordem).
+- `skills/licitacoes-comite-hub-brasil/references/sigilo-e-processo-apartado.md`: os três regimes de
+  sigilo (grau de sigilo × sigilo legal × valor estimado), PCIST/Ebserh artigo a artigo, regra do
+  documento **apartado em papel**, mecânica de credencial do processo sigiloso no SEI, mapa dos POPs
+  que mandam abrir processo sigiloso e o gancho de licitação (RCC arts. 30 e 265).
+
 ## [2026-12-10]
 
 ### Adicionado
