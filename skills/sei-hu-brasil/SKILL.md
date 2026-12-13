@@ -92,6 +92,7 @@ catálogo genérico `sei-brasil`; a mecânica é documentada lá.
 - O mesmo processo pode estar designado em **duas unidades** ao mesmo usuário. Conte
   designações e processos distintos separadamente.
 - Unidade sem nada designado devolve **zero tabelas** e nenhum caption: é vazio, não erro.
+- Ao editar documentos internos via CKEditor (`txaEditor_*`), o conteúdo usa entidades HTML (`&ccedil;`, `&atilde;`, `&mdash;`) — trate-as ao buscar/substituir texto.
 - Marcadores são configurados por órgão e mudam com o tempo; trate a coluna como texto,
   filtre pelo que existir hoje. A coluna "Anotação" traz lembrete do usuário, não status.
 
