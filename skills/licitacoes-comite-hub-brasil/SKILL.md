@@ -34,7 +34,7 @@ parecer jurídico — quem dá é a Conjur.
 
 Regras de leitura:
 
-- **Lei 8.666/93 e Lei 10.520/02 não se aplicam**; o que se invoca é Lei 13.303 + RCC.
+- **Lei 14.133/2021 não se aplica diretamente** às estatais (Leis 8.666/93 e 10.520/02 foram revogadas); o que se invoca é **Lei 13.303/2016 + RCC 3.0**.
 - POP nunca derroga RCC; norma operacional não pode restringir o que o RCC faculta.
 - Citar dispositivo **conferido na fonte publicada**, nunca de memória — número de artigo errado
   derruba a peça inteira na mesa de controle. Use `references/rcc-indice-artigos.md` para localizar
