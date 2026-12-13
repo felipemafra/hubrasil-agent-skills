@@ -1,5 +1,5 @@
 ---
-name: licitacoes-comite-hub-brasil
+name: licitacoes-comite-hu-brasil
 description: "Comitê de licitações da HU Brasil: RCC 3.0 na prática."
 version: 1.1.0
 license: MIT
