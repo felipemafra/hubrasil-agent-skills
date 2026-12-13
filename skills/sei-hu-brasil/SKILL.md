@@ -1,5 +1,5 @@
 ---
-name: sei-hub-brasil
+name: sei-hu-brasil
 description: "Perfil de instalação do SEI 4.x numa unidade Ebserh/HU Brasil: órgão, unidades, atribuídos e regras locais."
 version: 1.0.0
 license: GPL-3.0
